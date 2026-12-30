@@ -1,0 +1,7 @@
+.{
+    .name = .fractional_indexing,
+    .version = "0.1.0",
+    .minimum_zig_version = "0.17.1",
+    .fingerprint = 0xa2b0ad9e3fec8dae,
+    .paths = .{ "build.zig", "build.zig.zon", "src", "examples", "LICENSE", "README.md", "CHANGELOG.md" },
+}
